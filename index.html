@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VertexWebCo | Web Development Services</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="head">
+    <div class="head-inner">
+        <div class="head-content">
+
+            <h1 class="brand-name">VertexWebCo</h1>
+
+            <div class="mobile-header">
+                <a href="#contact" class="btn mobile-btn">Get Started</a>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <nav class="nav" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#contact" class="btn">Get Started</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-inner reveal">
+
+
+        <div class="home-content">
+            <div class="para">
+                <p class="para-text">Trusted Web Development Partner</p>
+
+                <h1 class="home-head">
+                    We Build Fast, Modern Websites<br>
+                    That Bring Real Customers
+                </h1>
+
+                <p class="para-text">
+                    Helping small and large businesses grow online with professional, mobile-friendly websites.
+                </p>
+
+                <div class="button">
+                    <button class="consulation-btn" onclick="scrollToContact()">
+                        Get Free Consultation    &rarr;
+                    </button>
+                    <button class="work-btn" onclick="scrollToPortfolio()"> 
+                        ▷   View Our Work
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/work.jpeg" alt="Work">
+        </div>
+    </div>
+
+      
+</section>
+
+<section class="services reveal" id="services">
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-sub">Everything you need to grow online</p>
+
+    <div class="service-grid">
+        <div class="service-card reveal ">
+            <h3>Business Websites</h3>
+            <p>Professional & trust-building websites.</p>
+        </div>
+
+        <div class="service-card reveal">
+            <h3>Landing Pages</h3>
+            <p>High-converting pages for ads.</p>
+        </div>
+
+        <div class="service-card reveal ">
+            <h3>Website Redesign</h3>
+            <p>Modern UI for old websites.</p>
+        </div>
+
+        <div class="service-card reveal">
+            <h3>Speed & SEO</h3>
+            <p>Fast loading + basic SEO setup.</p>
+        </div>
+    </div>
+</section>
+
+<section class="why reveal">
+    <h2 class="section-title">Why Choose VertexWebCo?</h2>
+    <ul>
+        <li>✔ Modern & clean design</li>
+        <li>✔ Mobile-friendly</li>
+        <li>✔ Fast delivery</li>
+        <li>✔ Affordable pricing</li>
+        <li>✔ Direct developer support</li>
+    </ul>
+</section>
+
+<section class="portfolio reveal " id="portfolio">
+    <h2 class="section-title">Our Work</h2>
+    <div class="portfolio-grid">
+        <div class="mockup reveal" onclick="openModal('Business Website')">Business Website</div>
+        <div class="mockup reveal" onclick="openModal('Landing Page')">Landing Page</div>
+        <div class="mockup reveal" onclick="openModal('Startup Website')">Startup Website</div>
+    </div>
+</section>
+
+<section class="testimonials reveal" id="testimonials">
+    <h2 class="section-title">What Clients Say</h2>
+    <p class="section-sub">Real feedback from businesses we helped</p>
+
+    <div class="testimonial-grid" id="testimonialGrid">
+        <!-- JS will dynamically populate testimonials here -->
+    </div>
+</section>
+
+
+
+<section class="contact reveal" id="contact">
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="section-sub">Tell me about your project and I’ll get back to you</p>
+
+    <form class="contact-form" id="contactForm">
+
+        <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Project Details</label>
+            <textarea id="message" rows="5" required></textarea>
+        </div>
+
+        <button type="submit" class="consulation-btn">
+            Send Message
+        </button>
+
+    </form>
+
+    <div class="contact-buttons reveal">
+        <a href="mailto:demopage1245@gmail.com" class="consulation-btn">
+            Email Us
+        </a>
+        <a href="https://wa.me/1234567890" class="work-btn">
+            WhatsApp Us
+        </a>
+    </div>
+</section>
+
+
+
+  
+
+<footer class="footer">
+    <p>© 2026 VertexWebCo. All rights reserved.</p>
+
+    <div class="social-icons">
+        <a href="https://example.com" target="_blank">
+            <img src="images/instagram.png" alt="Instagram">
+        </a>
+
+        <a href="https://example.com" target="_blank">
+            <img src="images/facebook.png" alt="Facebook">
+        </a>
+
+        <a href="https://wa.me/1234567890" target="_blank">
+            <img src="images/whatsapp.png" alt="WhatsApp">
+        </a>
+
+        <a href="mailto:demopage1245@gmail.com">
+            <img src="images/email.png" alt="Email">
+        </a>
+    </div>
+</footer>
+
+<div class="modal" id="portfolioModal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal()">×</span>
+
+        <h2 id="modalTitle">Project Title</h2>
+
+        <img src="images/work.jpeg" alt="Project Preview" class="modal-img">
+
+        <p class="modal-desc">
+            This is a professional website designed to help businesses build trust
+            and attract more customers online.
+        </p>
+
+        <p class="modal-tech">
+            <strong>Tech Used:</strong> HTML, CSS, JavaScript
+        </p>
+
+        <a href="#contact" class="consulation-btn">
+            Get Similar Website
+        </a>
+    </div>
+</div>
+
+
+
+
+<script src="js/script.js"></script>
+    
+</body>
+</html>
